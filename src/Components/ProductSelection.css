@@ -153,5 +153,116 @@ section h2 {
     color:black;
     display: inline-block;
 }
+/* Meals Section */
+.meal-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.num-people {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.num-people label {
+  font-weight: bold;
+}
 
+.num-people input[type="number"] {
+  width: 80px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+.meal-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 30px 100px;
+  margin-bottom: 25px;
+}
+.meal-item input{
+  margin-right: 10px;
+}
+.meal-item p{
+  text-align: center;
+}
+.meal-total-cost {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color:black;
+  padding: 10px 20px;
+}
 
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  width: 85%;
+  color: black;
+  max-width: 900px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.modal h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.modal h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #222;
+}
+
+.modal table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.modal th, .modal td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.modal th {
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+.modal button {
+  display: block;
+  margin: 0 auto;
+  padding: 8px 16px;
+  background: #081ae2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.modal button:hover {
+  background: #FFD93D;
+  color: #222;
+}
